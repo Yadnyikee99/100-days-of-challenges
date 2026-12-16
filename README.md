@@ -1,1 +1,1 @@
-# 100_Days_Challenegs
+# 100_Days_Challeneges
