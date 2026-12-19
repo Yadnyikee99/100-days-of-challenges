@@ -1,4 +1,4 @@
-<!-- 1. What is NumPy and why is it faster than Python lists for numerical operations?
+1. What is NumPy and why is it faster than Python lists for numerical operations?
 Numpy is the python library which is used for numerical computation, creating multidimensional array, mathematical operations, linear algebra and vectorization. It is faster than python lists because it is stored in contigious memory and implemented in optimized C with vectorization support.
 
 2. What is the difference between a Python list and a NumPy array?
@@ -49,4 +49,3 @@ Memory
 
 
 
--->
